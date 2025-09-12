@@ -1,8 +1,8 @@
-import React from "react";
+import React from 'react';
+import Main from './Structure/Main';
 
 const App: React.FC = () => {
-  let t = 123;
-  return <div>Hello World{t}</div>;
+    return <Main />;
 };
 
 export default App;

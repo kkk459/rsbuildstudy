@@ -1,22 +1,28 @@
 import { defineConfig } from '@rsbuild/core';
 import { pluginReact } from '@rsbuild/plugin-react';
+import { pluginSvgr } from '@rsbuild/plugin-svgr';
 import path from 'path';
 
 export default defineConfig({
-  plugins: [pluginReact()],
-  tools: {
-    rspack: {
-      resolve: {
-        extensions: ['.tsx', '.ts', '.jsx', '.js', '.json'],
-        alias: {
-          '@': path.resolve(__dirname, 'src'),
+    plugins: [
+        pluginReact(),
+        pluginSvgr({
+            svgrOptions: {
+                exportType: 'default',
+            },
+        }),
+    ],
+    tools: {
+        rspack: {
+            resolve: {
+                extensions: ['.tsx', '.ts', '.jsx', '.js', '.json', '.svg'],
+                alias: {
+                    '@': path.resolve(__dirname, 'src'),
+                },
+            },
         },
-      },
     },
-  }
-  
 });
-
 
 // export default defineConfig({
 //   // 入口配置，指定应用的主入口

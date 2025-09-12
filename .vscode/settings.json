@@ -1,0 +1,11 @@
+// .vscode/settings.json
+{
+    "editor.formatOnSave": true, // 保存自动格式化
+    "editor.defaultFormatter": "esbenp.prettier-vscode", // 使用 Prettier
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+        "jsx": "react-jsx", // ✅ 新的 JSX Transform
+        "types": ["react", "react-dom"],
+        "esModuleInterop": true, // ✅ 关键配置
+        "allowSyntheticDefaultImports": true, // 建议同时加
+        "baseUrl": ".", // 必须有
+        "paths": {
+            "@/*": ["src/*"] // 告诉 TS '@' 对应 src 目录
+        }
+    },
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "include": ["src", "src/**/*.d.ts"]
+}
