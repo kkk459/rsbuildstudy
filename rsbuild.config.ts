@@ -22,6 +22,24 @@ export default defineConfig({
             },
         },
     },
+    source: {
+        define: {
+            'process.env.NODE_ENV': JSON.stringify(process.env.NODE_ENV),
+            TWO: '1 + 1',
+            NAME: '999',
+        },
+        entry: {
+            index: './src/index.tsx',
+        },
+    },
+    output: {
+        cleanDistPath: true,
+        cssModules: {
+            auto: (resource) => {
+                return resource.includes('.module.') || resource.includes('.cssmodule.');
+            },
+        },
+    },
 });
 
 // export default defineConfig({
